@@ -4,4 +4,6 @@ Before you run ./gradle firefoxHeadlessTest, you have to run the following comma
 * Xvfb :1 -screen 0 1024x768x24 &
 * export DISPLAY=:1
 
+firefoxHeadlessTest also required running the following command in the docker build: "dbus-uuidgen > /var/lib/dbus/machine-id"
+
 Interestingly enough, this is not needed for chromeHeadlessTest.
