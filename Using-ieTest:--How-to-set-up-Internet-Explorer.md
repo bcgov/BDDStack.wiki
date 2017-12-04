@@ -24,7 +24,7 @@ For 64-bit Windows installations, the key is
 
 Please note that the FEATURE\_BFCACHE subkey may or may not be present, and should be created if it is not present. Important: Inside this key, **create a DWORD value named iexplore.exe with the value of 0.**
 
-![](BDDStack/images/regie.png)
+![](https://github.com/rstens/BDDStack/blob/master/images/regie.png)
 
 ## Used Links:
 
