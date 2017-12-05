@@ -1,5 +1,5 @@
 Replace:
-
+~~~~
 node('master') {
 	stage('Functional Test') {
 	//the checkout is mandatory, otherwise functional test would fail
@@ -15,9 +15,9 @@ node('master') {
         }
     }
 }
-
+~~~~
 with
-
+~~~~
 node('bddstack') {
 	stage('Functional Test') {
 	//the checkout is mandatory, otherwise functional test would fail
@@ -32,5 +32,5 @@ node('bddstack') {
 			}
         }
     }
-
 }
+~~~~
