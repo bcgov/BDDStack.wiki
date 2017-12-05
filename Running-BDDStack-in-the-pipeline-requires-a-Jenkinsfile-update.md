@@ -1,6 +1,6 @@
 Replace:
 
-`node('master') {`
+```node('master') {`
 	
 	`stage('Functional Test') {`
 	`//the checkout is mandatory, otherwise functional test would fail`
@@ -16,11 +16,11 @@ Replace:
         `}`
     `}`
 
-`}`
+`}```
 
 with
 
-`node('bddstack') {`
+```node('bddstack') {`
 	
 	`stage('Functional Test') {`
 		`//the checkout is mandatory, otherwise functional test would fail`
@@ -36,4 +36,4 @@ with
         `}`
     `}`
 
-`}`
+`}```
