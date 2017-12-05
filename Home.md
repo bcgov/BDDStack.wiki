@@ -3,7 +3,7 @@
 ### Introduction
 This framework has been designed to be extremely basic in design, simple to use and administer, and most of all easy to incorporate within any Web Based Application project.
 
-BCGovehas adopted this framework in order to enable BDD. 
+BCGov has adopted this framework in order to enable BDD. 
 
 BDDStack is based on:
  
