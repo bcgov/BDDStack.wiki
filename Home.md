@@ -19,7 +19,6 @@ BDDStack is based on:
    Behaviour-Driven Development (http://spockframework.org/)
 
 These frameworks allow us to expand the functional (BDD) tests to a large degree and increased sophistication.
-The following section contain specific guidance with regards to the GWELLS usage of this toolstack.
 ----
 
 ## Usage
