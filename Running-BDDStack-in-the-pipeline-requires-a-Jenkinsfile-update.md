@@ -1,7 +1,6 @@
 Replace:
-
-`node('bddstack') {
-	
+`
+node('bddstack') {
 	stage('Functional Test') {
 		//the checkout is mandatory, otherwise functional test would fail
         echo "checking out source"
@@ -15,7 +14,8 @@ Replace:
 			}
         }
     }
-}`
+}
+`
 
 
 with
