@@ -12,7 +12,6 @@ So: `gradlew -DchromeTest.single=Fl chromeTest`
 
 Will run all test classes starting with "Fl"
 
-That's interesting
 For instance: if you want to make a test suite for smoke testing, you could create test class wrappers like this:
 ~~~~
 class SmokeFlowSpecs extends FlowSpecs { }
