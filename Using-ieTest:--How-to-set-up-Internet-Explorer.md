@@ -1,4 +1,4 @@
-In order to use **ieTest**, you need change the set up of Inter Explorer:
+In order to use **ieTest**, you need change the set up of Internet Explorer:
 
 1. Change IE Settings 
 2. Change Registry 
