@@ -34,3 +34,4 @@ node('bddstack') {
     }
 }
 ~~~~
+We have also enable firefoxHeadlessTest, but it requires a few more actions. We'll document this shortly.
