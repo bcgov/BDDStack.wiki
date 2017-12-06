@@ -1,4 +1,4 @@
-firefoxHeadlessTest in CentOS (see the Dockerfile) runs into an issue that requires a few things to be run before firefox can run:
+firefoxHeadlessTest in CentOS (see the [Dockerfile](https://github.com/BCDevOps/BDDStack/blob/master/docker/Dockerfile)) runs into an issue that requires a few things to be run before firefox can run:
 
 Before you run ./gradle firefoxHeadlessTest, you have to run the following commands:
 
