@@ -44,3 +44,4 @@ Configure Jenkins:
 
     ![Jenkins Kubernetes Pod Config](https://github.com/BCDevOps/BDDStack/blob/master/images/jenkins-slave-bddstack-kubernetes-pod-template-config.jpeg)
 
+3.) 
