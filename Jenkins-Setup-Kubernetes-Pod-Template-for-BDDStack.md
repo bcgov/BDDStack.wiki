@@ -1,31 +1,20 @@
 # Pipeline Example: 
 
-`
-
+~~~~
 node('jenkins-slave-bddstack') {
-
     try {
-
     	stage('validation') {
-
            echo "checking out source"
-
            checkout scm
-
            dir('functional-tests') {
-
               sh "./gradlew chromeHeadlessTest"
-
            }
-
         }
-
     } finally {
-
       archiveArtifacts allowEmptyArchive: true, artifacts: 'functional-tests/build/reports/**/*'
-
-    }}
-`
+    }
+}
+~~~~
 
 Configure Jenkins:
 1. (Optional) 
