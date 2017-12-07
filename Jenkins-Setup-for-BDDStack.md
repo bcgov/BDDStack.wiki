@@ -20,9 +20,11 @@ node('bddstack') {
 }
 ~~~~
 
-# Configure Jenkins
 
-### Kubernetes Pod Template Config
+1. Configure Jenkins
+
+    Kubernetes Pod Template Config
+
     In "Jenkins - Manage Jenkins - Config System" screen under "Cloud - Kubernetes - Images" add a 
     "Kubernetes Pod Template". 
 
