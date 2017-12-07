@@ -18,7 +18,7 @@ node('jenkins-slave-bddstack') {
 
 # Configure Jenkins
 
-1. (Optional) 
+1. (Optional) OpenShift Jenkins Sync Config
     In "Jenkins - Manage Jenkins - Config System" screen under "OpenShift Jenkins Sync" add the "openshift" namespace.
     This config will "auto configure" junkins kubernetes pods who's node name matches an image name in the
     openshift image stream. (i.e node(jenkins-slave-bddstack) will configure a kubernetes pod template with the name
@@ -27,7 +27,7 @@ node('jenkins-slave-bddstack') {
 
     ![OpenShift Jenkins Sync Config](https://github.com/BCDevOps/BDDStack/blob/master/images/jenkins-openshift-sync-setup.jpeg)
 
-2.)
+2. Kubernetes Pod Template Config
     In "Jenkins - Manage Jenkins - Config System" screen under "Cloud - Kubernetes - Images" add a 
     "Kubernetes Pod Template". Note: Step 1 and a 1st pipeline execution will create the template 
     with default values. 
