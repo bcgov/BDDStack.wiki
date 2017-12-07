@@ -25,6 +25,7 @@ node('bddstack') {
 2. Kubernetes Pod Template Config
     In "Jenkins - Manage Jenkins - Config System" screen under "Cloud - Kubernetes - Images" add a 
     "Kubernetes Pod Template". 
+
     NOTE: You might want to update the Memory settings to 4Gi Max memory.
     
     ![](https://github.com/BCDevOps/BDDStack/blob/master/images/bddstack-kubernet-pod-template.jpeg)
