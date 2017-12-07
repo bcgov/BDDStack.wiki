@@ -16,7 +16,8 @@ node('jenkins-slave-bddstack') {
 }
 ~~~~
 
-Configure Jenkins:
+# Configure Jenkins
+
 1. (Optional) 
     In "Jenkins - Manage Jenkins - Config System" screen under "OpenShift Jenkins Sync" add the "openshift" namespace.
     This config will "auto configure" junkins kubernetes pods who's who's node m=name matches an image name in the
@@ -33,4 +34,3 @@ Configure Jenkins:
 
     ![Jenkins Kubernetes Pod Config](https://github.com/BCDevOps/BDDStack/blob/master/images/jenkins-slave-bddstack-kubernetes-pod-template-config.jpeg)
 
-3.) 
