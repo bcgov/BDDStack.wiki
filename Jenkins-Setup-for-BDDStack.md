@@ -1,6 +1,6 @@
 # Dockerfile for Jenkins Slave BDDStack (FYI)
 
-[https://github.com/BCDevOps/openshift-tools/blob/master/provisioning/jenkins-slaves/bddstack](Jenkins-slave-bddstack-dockerfile)
+https://github.com/BCDevOps/openshift-tools/blob/master/provisioning/jenkins-slaves/bddstack
 
 # Pipeline Example: 
 
