@@ -31,7 +31,8 @@ node('bddstack') {
     "Kubernetes Pod Template". 
 
     Values to set: 
-      Docker image: 172.50.0.2:5000/openshift/jenkins-slave-bddstack
+      
+       Docker image: 172.50.0.2:5000/openshift/jenkins-slave-bddstack
        Arguments to pass to the command: ${computer.jnlpmac} ${computer.name}
 
     NOTE: You want to update the Memory settings to 4Gi Max memory.
