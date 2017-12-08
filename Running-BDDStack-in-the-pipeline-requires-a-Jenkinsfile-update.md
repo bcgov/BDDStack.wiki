@@ -29,6 +29,8 @@ node('bddstack') {
 				sh './gradlew --debug --stacktrace chromeHeadlessTest'
 			} finally { 
 				archiveArtifacts allowEmptyArchive: true, artifacts: 'build/reports/**/*'
+                                archiveArtifacts allowEmptyArchive: true, artifacts: 'build/test-results/**/*'
+                                junit 'build/test-results/**/*.xml'
 			}
         }
     }
@@ -47,6 +49,8 @@ node('bddstack') {
                               sh 'Xvfb :1 -screen 0 1024x768x24 &;export DISPLAY=:1;./gradlew --debug --stacktrace firefoxHeadlessTest'
 			} finally { 
 				archiveArtifacts allowEmptyArchive: true, artifacts: 'build/reports/**/*'
+                                archiveArtifacts allowEmptyArchive: true, artifacts: 'build/test-results/**/*'
+                                junit 'build/test-results/**/*.xml'
 			}
         }
     }
