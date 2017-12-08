@@ -16,6 +16,8 @@ node('bddstack') {
         }
     } finally {
       archiveArtifacts allowEmptyArchive: true, artifacts: 'functional-tests/build/reports/**/*'
+      archiveArtifacts allowEmptyArchive: true, artifacts: 'build/test-results/**/*'
+      junit 'build/test-results/**/*.xml'
     }
 }
 ~~~~
