@@ -30,7 +30,11 @@ node('bddstack') {
     In "Jenkins - Manage Jenkins - Config System" screen under "Cloud - Kubernetes - Images" add a 
     "Kubernetes Pod Template". 
 
-    NOTE: You might want to update the Memory settings to 4Gi Max memory.
+    Values to set: 
+      Docker image: 172.50.0.2:5000/openshift/jenkins-slave-bddstack
+       Arguments to pass to the command: ${computer.jnlpmac} ${computer.name}
+
+    NOTE: You want to update the Memory settings to 4Gi Max memory.
     
     ![](https://github.com/BCDevOps/BDDStack/blob/master/images/bddstack-kubernet-pod-template.jpeg)
 
