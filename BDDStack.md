@@ -12,7 +12,7 @@
 [JenkinsFile updates required](https://github.com/BCDevOps/BDDStack/wiki/Running-BDDStack-in-the-pipeline-requires-a-Jenkinsfile-update)
 
 ### Caveat
-[Potential issue with _gradlew _in Linux](https://github.com/BCDevOps/BDDStack/wiki/Potential-issue-with-gradlew-on-Linux-(or-the-pipeline))
+[Potential issue with gradlew in Linux](https://github.com/BCDevOps/BDDStack/wiki/Potential-issue-with-gradlew-on-Linux-(or-the-pipeline))
 
 # Using BDDStack
 [Minimize the changes you need to make in the BDDStack Configuration files by using environment variables]( https://github.com/BCDevOps/BDDStack/wiki/Changing-your-baseUrl-without-having-to-change-GebConfig.groovy)
