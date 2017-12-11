@@ -1,5 +1,3 @@
-# Functional Testing/BDD Testing Framework - BCGOV Edition
-
 # Introduction
 [Introduction](https://github.com/BCDevOps/BDDStack/wiki/Introduction)
 
