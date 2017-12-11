@@ -17,7 +17,7 @@
 # Using BDDStack
 [Minimize the changes you need to make in the BDDStack Configuration files by using environment variables]( https://github.com/BCDevOps/BDDStack/wiki/Changing-your-baseUrl-without-having-to-change-GebConfig.groovy)
 
-[Run just one Test Class](https://github.com/BCDevOps/BDDStack/wiki/Running-just-one-Test-Class)
+[Run just one Test Class](https://github.com/BCDevOps/BDDStack/wiki/Running-just-one-Test-Class), to allow for targeted testing and to allow for better test suite organization.
 
 If you want to runs tests against Internet Explorer, you need to make the following [changes](
 https://github.com/BCDevOps/BDDStack/wiki/Using-ieTest:--How-to-set-up-Internet-Explorer) to IE on your workstation.
