@@ -1,21 +1,30 @@
 # Functional Testing/BDD Testing Framework - BCGOV Edition
 
-### Introduction
-This framework has been designed to be extremely basic in design, simple to use and administer, and most of all easy to incorporate within any Web Based Application project.
+# Introduction
+[Introduction](https://github.com/BCDevOps/BDDStack/wiki/Introduction)
 
-BCGov has adopted this framework in order to enable BDD. 
+# Getting Started
+[Pre-requisites](https://github.com/BCDevOps/BDDStack/wiki/Pre-Requisites)
 
-BDDStack is based on:
- 
-1. Geb Browser Automation Framework (http://www.gebish.org/)
+[Transfer your NavUnit tests to the new framework](https://github.com/BCDevOps/BDDStack/wiki/How-to-transfer-your-old-tests-to-this-new-framework)
 
-> It brings together the power of WebDriver, the elegance of jQuery content selection, the robustness of Page Object modelling and the expressiveness of the Groovy language.
+## Set up..
+[Jenkins Setup for running in the pipeline](https://github.com/BCDevOps/BDDStack/wiki/Jenkins-Setup-for-BDDStack)
 
-> Page Object Model is a design pattern to create Object Repository for web UI elements.
-  Under this model, for each web page in the application, there should be corresponding page class.
-  This Page class will find the WebElements of that web page and also contains Page methods which perform operations on those WebElements.
- 
-2. Spock Framework
-   Behaviour-Driven Development (http://spockframework.org/)
+[JenkinsFile updates required](https://github.com/BCDevOps/BDDStack/wiki/Running-BDDStack-in-the-pipeline-requires-a-Jenkinsfile-update)
 
-These frameworks allow us to expand the functional (BDD) tests to a large degree and increased sophistication.
+### Caveat
+[Potential issue with gradlew in Linux](https://github.com/BCDevOps/BDDStack/wiki/Potential-issue-with-gradlew-on-Linux-(or-the-pipeline))
+
+# Using BDDStack
+[Minimize the changes you need to make in the BDDStack Configuration files by using environment variables]( https://github.com/BCDevOps/BDDStack/wiki/Changing-your-baseUrl-without-having-to-change-GebConfig.groovy)
+
+[Run just one Test Class](https://github.com/BCDevOps/BDDStack/wiki/Running-just-one-Test-Class), to allow for targeted testing and to allow for better test suite organization.
+
+If you want to runs tests against Internet Explorer, you need to make the following [changes](
+https://github.com/BCDevOps/BDDStack/wiki/Using-ieTest:--How-to-set-up-Internet-Explorer) to IE on your workstation.
+
+BDDStack generates 4 types of [reports](https://github.com/BCDevOps/BDDStack/wiki/Reports) from your test runs.
+
+# Miscelleaneous
+How to make [Firefox Headless testing](https://github.com/BCDevOps/BDDStack/wiki/Running-firefoxHeadlessTest-in-CentOS) work on a non-GUI CentOS image.
