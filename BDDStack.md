@@ -8,10 +8,11 @@
 
 ## Set up..
 [Jenkins Setup for running in the pipeline](https://github.com/BCDevOps/BDDStack/wiki/Jenkins-Setup-for-BDDStack)
+
 [JenkinsFile updates required](https://github.com/BCDevOps/BDDStack/wiki/Running-BDDStack-in-the-pipeline-requires-a-Jenkinsfile-update)
 
 ### Caveat
-[Potential issue wit _gradlew _in Linux](https://github.com/BCDevOps/BDDStack/wiki/Potential-issue-with-gradlew-on-Linux-(or-the-pipeline))
+[Potential issue with _gradlew _in Linux](https://github.com/BCDevOps/BDDStack/wiki/Potential-issue-with-gradlew-on-Linux-(or-the-pipeline))
 
 
 
