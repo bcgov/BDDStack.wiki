@@ -15,11 +15,16 @@
 [Potential issue with _gradlew _in Linux](https://github.com/BCDevOps/BDDStack/wiki/Potential-issue-with-gradlew-on-Linux-(or-the-pipeline))
 
 # Using BDDStack
-[Minimize the changes you need to make in the BDDStack Configuration files by using environment variables[( https://github.com/BCDevOps/BDDStack/wiki/Changing-your-baseUrl-without-having-to-change-GebConfig.groovy)
+[Minimize the changes you need to make in the BDDStack Configuration files by using environment variables]( https://github.com/BCDevOps/BDDStack/wiki/Changing-your-baseUrl-without-having-to-change-GebConfig.groovy)
 
 [Run just one Test Class](https://github.com/BCDevOps/BDDStack/wiki/Running-just-one-Test-Class)
 
 If you want to runs tests against Internet Explorer, you need to make the following [changes](
 https://github.com/BCDevOps/BDDStack/wiki/Using-ieTest:--How-to-set-up-Internet-Explorer) to IE on your workstation.
+
+BDDStack generates 4 types of [reports](https://github.com/BCDevOps/BDDStack/wiki/Reports) from your test runs.
+
+# Miscelleaneous
+How to make [Firefox Headless testing](https://github.com/BCDevOps/BDDStack/wiki/Running-firefoxHeadlessTest-in-CentOS) work on a non-GUI CentOS image.
 
 
