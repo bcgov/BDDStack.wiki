@@ -7,7 +7,7 @@ Once you have obtained, installed, and configured the test to use the correct Se
 * Enable Remote Automation in the Develop menu. This is toggled via Develop > Allow Remote Automation in the menu bar.
 * Authorize safaridriver to launch the webdriverd service which hosts the local web server. To permit this, run `sudo /usr/bin/safaridriver --enable` once manually and complete the authentication prompt.
 
-## safaridriver quits immediately after launch when running Safari 10 on El Capitan
+## When safaridriver quits immediately after launch when running Safari 10 on El Capitan
 Some users reported that they could not get safaridriver to run correctly after installing Safari 10 on El Capitan. The main symptom of this issue is that safaridriver will quit immediately when launched manually via the command line. This happens because a launchd plist used by safaridriver is not automatically loaded. Here’s the workaround:
 
 * Check the status of the com.apple.webdriverd launchd plist:
