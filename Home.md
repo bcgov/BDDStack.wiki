@@ -19,8 +19,10 @@
 
 [Run just one Test Class](https://github.com/BCDevOps/BDDStack/wiki/Running-just-one-Test-Class), to allow for targeted testing and to allow for better test suite organization.
 
-If you want to runs tests against Internet Explorer, you need to make the following [changes](
+If you want to run tests against Internet Explorer, you need to make the following [changes](
 https://github.com/BCDevOps/BDDStack/wiki/Using-ieTest:--How-to-set-up-Internet-Explorer) to IE on your workstation.
+
+If you want to run tests against Safari in MacOS(only), please read the following [wiki page](https://github.com/BCDevOps/BDDStack/wiki/Safari-Set-up).
 
 BDDStack generates 4 types of [reports](https://github.com/BCDevOps/BDDStack/wiki/Reports) from your test runs.
 
