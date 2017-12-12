@@ -8,11 +8,11 @@ When running a WebDriver test in Safari, test execution is confined to special A
 ## safaridriver quits immediately after launch when running Safari 10 on El Capitan
 Some users reported that they could not get safaridriver to run correctly after installing Safari 10 on El Capitan. The main symptom of this issue is that safaridriver will quit immediately when launched manually via the command line. This happens because a launchd plist used by safaridriver is not automatically loaded. Here’s the workaround:
 
-# Check the status of the com.apple.webdriverd launchd plist:
+* Check the status of the com.apple.webdriverd launchd plist:
 
 `launchctl list | grep webdriverd`
 
-# If it's not loaded, use this command to load the launchd plist:
+* If it's not loaded, use this command to load the launchd plist:
 
 `launchctl load /System/Library/LaunchAgents/com.apple.webdriverd.plist`
 
