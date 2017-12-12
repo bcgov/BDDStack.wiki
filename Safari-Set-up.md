@@ -1,7 +1,7 @@
 Safari now provides native support for the WebDriver API. Starting with Safari 10 on OS X El Capitan and macOS Sierra, Safari comes bundled with a new driver implementation that’s maintained by the Web Developer Experience team at Apple. Safari’s driver is launchable via the `/usr/bin/safaridriver` executable, and most client libraries provided by Selenium will automatically launch the driver this way without further configuration.
 
 ## Configure your Mac
-Once you have obtained, installed, and configured the test to use the correct Selenium library version, you need to configure Safari to allow automation. As a feature intended for developers, Safari’s WebDriver support is turned off by default. To turn on WebDriver support, do the following:
+As a feature intended for developers, Safari’s WebDriver support is turned off by default. To turn on WebDriver support, do the following:
 
 * Ensure that the Develop menu is available. It can be turned on by opening Safari preferences (Safari > Preferences in the menu bar), going to the Advanced tab, and ensuring that the Show Develop menu in menu bar checkbox is checked.
 * Enable Remote Automation in the Develop menu. This is toggled via Develop > Allow Remote Automation in the menu bar.
