@@ -21,3 +21,5 @@ Some users reported that they could not get safaridriver to run correctly after 
 This issue only manifests on El Capitan when installing a newer Safari through an application update instead of an OS update. Users running safaridriver on macOS Sierra should be unaffected.
 
 Information from https://webkit.org/blog/6900/webdriver-support-in-safari-10/
+
+## Issues
