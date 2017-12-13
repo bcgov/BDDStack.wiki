@@ -23,3 +23,4 @@ This issue only manifests on El Capitan when installing a newer Safari through a
 Information from https://webkit.org/blog/6900/webdriver-support-in-safari-10/
 
 ## Issues
+* https://github.com/BCDevOps/BDDStack/issues/1
