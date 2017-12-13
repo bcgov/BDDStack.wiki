@@ -8,6 +8,6 @@ We have tested this on:
 * RHEL7 (headless) on OpenShift
 
 The main requirement is Java (8.0) either OpenJDK or Oracle JDK.
-Java 9.0 will actually cause some issues.
+Java 9.0 will cause some issues.
 
 The OpenShift Pipeline actually uses OpenJDK.
