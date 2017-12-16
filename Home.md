@@ -26,5 +26,9 @@ If you want to run tests against Safari in MacOS(only), please read the followin
 
 BDDStack generates 4 types of [reports](https://github.com/BCDevOps/BDDStack/wiki/Reports) from your test runs.
 
+# Overview o the Test Tools Used
+
+[Tools](https://github.com/BCDevOps/BDDStack/wiki/Testing-Tools-Usage-Overview)
+
 # Miscelleaneous
 How to make [Firefox Headless testing](https://github.com/BCDevOps/BDDStack/wiki/Running-firefoxHeadlessTest-in-CentOS) work on a non-GUI CentOS image.
