@@ -26,6 +26,8 @@ If you want to run tests against Safari in MacOS(only), please read the followin
 
 BDDStack generates 4 types of [reports](https://github.com/BCDevOps/BDDStack/wiki/Reports) from your test runs.
 
+[BDDStack and AngularJS](https://github.com/BCDevOps/BDDStack/wiki/Testing-AngularJS-Applications)
+
 # Overview of the Test Tools Used
 
 [Tools](https://github.com/BCDevOps/BDDStack/wiki/Testing-Tools-Usage-Overview)
