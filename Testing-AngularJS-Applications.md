@@ -100,12 +100,12 @@ This solution works, but better and consistent results were obtained by includin
 BDDSTack and Angular play together well but there are a few quirks:
 
 * Sometimes you have to force scrolling an element into view. See the code in the HomePage.groovy included in this example.
-* On occasion a link will not respond to a click but needs a [***to*** directive]:(http://www.gebish.org/manual/current/#content-dsl-to).
+* On occasion a link will not respond to a click but needs a [***to*** directive](http://www.gebish.org/manual/current/#content-dsl-to).
 * It is advantageous to put unique IDs in every element as this is the most stable way of addressing elements in your pages. Be careful to keep the IDs unique in the page though as HTML5 does not allow duplicate IDs.
-* Review the [BC Developer's Exchange Test code]:(https://github.com/BCDevExchange/devex/tree/develop/functional-tests) for some more examples of tweaks that the code needed to effectively work with the application.
+* Review the [BC Developer's Exchange Test code](https://github.com/BCDevExchange/devex/tree/develop/functional-tests) for some more examples of tweaks that the code needed to effectively work with the application.
 
 ## Conclusion
 We are able to effectively test AngularJS based applications, but there are a few thinsg that you need to do in order to make this work well. (Or better: make this work at all.)
 
 ## References
-[Original code]:(https://gist.github.com/antony/270006c36ac7799a5299)
+[Original code](https://gist.github.com/antony/270006c36ac7799a5299)
