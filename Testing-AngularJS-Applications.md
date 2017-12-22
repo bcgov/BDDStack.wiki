@@ -1,4 +1,4 @@
-# Angular
+# AngularJS
 In order for BDDStack to work properly with AngularJS based applications, you need to add a feature to your test scripts.
 More specifically, you need to add an extension, which helps BDDStack determine if Angular has finished rendering the page so that the regular test activities can take place.
 
@@ -109,3 +109,4 @@ We are able to effectively test AngularJS based applications, but there are a fe
 
 ## References
 [Original code](https://gist.github.com/antony/270006c36ac7799a5299)
+[AngularJS Web site](https://angularjs.org/)
