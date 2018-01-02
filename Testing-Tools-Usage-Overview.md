@@ -2,7 +2,7 @@ In our testing we do incorporate more tools (at different stages).
 Below is a listing of the common tools used on a daily basis. Each of the tools below can be used by a developer before the code gets committed to GitHub.
 
 # Products Used
-[BBD Stack](https://github.com/BCDevOps/BBDStack/)  
+[BDD Stack](https://github.com/BCDevOps/BBDStack/)  
 [SonarQube](http://sonarqube-tfrs-tools.pathfinder.gov.bc.ca/)  
 [BootLint](https://github.com/twbs/bootlint#in-the-browser)  
 [AChecker](https://achecker.ca/checker/index.php): A tool recommended on the [BC Government Accessibility](https://www2.gov.bc.ca/gov/content/home/accessibility) page  
