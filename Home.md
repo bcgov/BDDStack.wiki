@@ -25,6 +25,7 @@ https://github.com/BCDevOps/BDDStack/wiki/Using-ieTest:--How-to-set-up-Internet-
 If you want to run tests against Safari in MacOS(only), please read the following [wiki page](https://github.com/BCDevOps/BDDStack/wiki/Safari-Set-up).
 
 BDDStack generates 4 types of [reports](https://github.com/BCDevOps/BDDStack/wiki/Reports) from your test runs.
+[Here](https://github.com/BCDevOps/BDDStack/wiki/Making-BDDStack-Reports-available-through-Jenkins-Menu-items) is how you make these reports available in your Jenkins Menu.
 
 [BDDStack and AngularJS](https://github.com/BCDevOps/BDDStack/wiki/Testing-AngularJS-Applications)
 
