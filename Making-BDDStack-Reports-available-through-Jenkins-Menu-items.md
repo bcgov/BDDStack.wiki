@@ -8,5 +8,6 @@ The following describes a method to show the reports via a Jenkins menu entry, m
 1. The standard Jenkins JUnit report
 
 In order to set this up you need to do the following:
+1. Install the Jenkins [HTML Publisher Plugin](https://wiki.jenkins.io/display/JENKINS/HTML+Publisher+Plugin) 
 
 
