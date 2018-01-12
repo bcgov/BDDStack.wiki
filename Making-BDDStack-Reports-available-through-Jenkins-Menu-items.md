@@ -26,7 +26,7 @@ node('bddstack') {
                 archiveArtifacts allowEmptyArchive: true, artifacts: 'build/test-results/**/*'
                 junit 'build/test-results/**/*.xml'
 ~~~~
-
+**Add The following lines**
 ~~~~
                 publishHTML (target: [
                             allowMissing: false,
@@ -45,12 +45,50 @@ node('bddstack') {
                             reportName: "Full Test Report"
                         ])        
 ~~~~
-
+**This will make the reports available to the Jenkins menu**
 ~~~~
 	    }
         }
     }
 }
 ~~~~ 
+
+The complete entry for you copying pleasure:
+~~~~
+node('bddstack') {
+
+	stage('FT on Dev') {
+		//the checkout is mandatory, otherwise functional test would fail
+        echo "checking out source"
+        echo "Build: ${BUILD_ID}"
+        checkout scm
+        dir('functional-tests') {
+	    try {
+                sh './gradlew --debug --stacktrace chromeHeadlessTest'
+	    } finally {
+		        archiveArtifacts allowEmptyArchive: true, artifacts: 'build/reports/**/*'
+                archiveArtifacts allowEmptyArchive: true, artifacts: 'build/test-results/**/*'
+                junit 'build/test-results/**/*.xml'
+                publishHTML (target: [
+                            allowMissing: false,
+                            alwaysLinkToLastBuild: false,
+                            keepAll: true,
+                            reportDir: 'build/reports/spock',
+                            reportFiles: 'index.html',
+                            reportName: "BDD Spock Report"
+                        ])
+                publishHTML (target: [
+                            allowMissing: false,
+                            alwaysLinkToLastBuild: false,
+                            keepAll: true,
+                            reportDir: 'build/reports/tests/chromeHeadlessTest',
+                            reportFiles: 'index.html',
+                            reportName: "Full Test Report"
+                        ])        
+	    }
+        }
+    }
+}
+~~~~
 
 
