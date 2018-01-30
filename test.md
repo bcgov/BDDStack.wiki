@@ -1,5 +1,3 @@
-This example demonstrates how to analyze a simple Java project with Gradle.
-
 Prerequisites
 =============
 * [SonarQube](http://www.sonarqube.org/downloads/) 6.7+
@@ -30,4 +28,3 @@ To run the scans on your local development machine and report the results on the
 * Install ```SonarQube.Scanner.MSBuild.exe```, follow the instructions under "On CI Server" [here](https://docs.sonarqube.org/display/SCAN/Scanning+on+Windows) all but step 6B.
 * Update the ```scanDotNet.cmd``` command to point to the right path for MSBUILD. The path should end with ```15.0\Bin\amd64\MSBuild.exe``` otherwise the build will not succeed.
 * Be aware that the system is trying to use the Sonarqube.Analysis file that is located in the directory where you installed ```SonarQube.Scanner.MSBuild.exe```.
-* 
