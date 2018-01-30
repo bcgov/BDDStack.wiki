@@ -23,7 +23,7 @@ To run the scans on your local development machine and report the results on the
         property "sonar.host.url", "https://sonarqube-tran-hets-tools.pathfinder.gov.bc.ca"
         property "sonar.projectName", "HETS - OTHER - <INSERT YOUR NAME HERE>"
         property "sonar.projectKey", "org.sonarqube:bcgov-hets-other-<INSERT YOUR NAME HERE>"
-~~~
+````
 * In the sonar-runner directory run: ```gradlew sonarqube```
 
 ***Running the scan for all C# content***
