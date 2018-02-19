@@ -26,7 +26,7 @@ podTemplate(label: 'bddstack', name: 'bddstack', serviceAccount: 'jenkins', clou
     resourceRequestCpu: '500m',
     resourceLimitCpu: '1000m',
     resourceRequestMemory: '1Gi',
-    resourceLimitMemory: '2Gi',
+    resourceLimitMemory: '4Gi',
     workingDir: '/home/jenkins',
     command: '',
     args: '${computer.jnlpmac} ${computer.name}'
@@ -61,7 +61,7 @@ podTemplate(label: 'bddstack', name: 'bddstack', serviceAccount: 'jenkins', clou
     resourceRequestCpu: '500m',
     resourceLimitCpu: '1000m',
     resourceRequestMemory: '1Gi',
-    resourceLimitMemory: '2Gi',
+    resourceLimitMemory: '4Gi',
     workingDir: '/home/jenkins',
     command: '',
     args: '${computer.jnlpmac} ${computer.name}'
