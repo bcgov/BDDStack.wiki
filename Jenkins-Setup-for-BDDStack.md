@@ -41,6 +41,8 @@ podTemplate(label: 'bddstack', name: 'bddstack', serviceAccount: 'jenkins', clou
 
 1. Configure Jenkins
 
-    Kubernetes Pod Template are created on a as needed basis with the "PODTemplate" instructions.
+    Kubernetes Pod Template is created on a as needed basis with the "podTemplate" instruction.
 
-    Terefore there is no need to configure a kubernetes pod template in the Jenkins configuration.
+    See https://github.com/jenkinsci/kubernetes-plugin for more info.
+
+    Therefore there is no need to configure a kubernetes pod template in the Jenkins configuration.
