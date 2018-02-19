@@ -5,37 +5,42 @@ https://github.com/BCDevOps/openshift-tools/blob/master/provisioning/jenkins-sla
 # Pipeline Example: 
 
 ~~~~
-node('bddstack') {
-    try {
-    	stage('validation') {
-           echo "checking out source"
-           checkout scm
-           dir('functional-tests') {
-              sh "./gradlew chromeHeadlessTest"
-           }
+//See https://github.com/jenkinsci/kubernetes-plugin
+podTemplate(label: 'bddstack', name: 'bddstack', serviceAccount: 'jenkins', cloud: 'openshift', containers: [
+  containerTemplate(
+    name: 'jnlp',
+    image: '172.50.0.2:5000/openshift/jenkins-slave-bddstack',
+    resourceRequestCpu: '500m',
+    resourceLimitCpu: '1000m',
+    resourceRequestMemory: '1Gi',
+    resourceLimitMemory: '4Gi',
+    workingDir: '/home/jenkins',
+    command: '',
+    args: '${computer.jnlpmac} ${computer.name}'
+  )
+]) {
+     node('bddstack') {
+	stage('Functional Test') {
+	//the checkout is mandatory, otherwise functional test would fail
+          echo "checking out source"
+          checkout scm
+          dir('functional-tests') {
+			try {
+				sh './gradlew --debug --stacktrace chromeHeadlessTest'
+			} finally { 
+				archiveArtifacts allowEmptyArchive: true, artifacts: 'build/reports/**/*'
+                                archiveArtifacts allowEmptyArchive: true, artifacts: 'build/test-results/**/*'
+                                junit 'build/test-results/**/*.xml'
+			}
+          }
         }
-    } finally {
-      archiveArtifacts allowEmptyArchive: true, artifacts: 'functional-tests/build/reports/**/*'
-      archiveArtifacts allowEmptyArchive: true, artifacts: 'build/test-results/**/*'
-      junit 'build/test-results/**/*.xml'
-    }
-}
+     }
+   }
 ~~~~
 
 
 1. Configure Jenkins
 
-    Kubernetes Pod Template Config
+    Kubernetes Pod Template are created on a as needed basis with the "PODTemplate" instructions.
 
-    In "Jenkins - Manage Jenkins - Config System" screen under "Cloud - Kubernetes - Images" add a 
-    "Kubernetes Pod Template". 
-
-    Values to set: 
-      
-       Docker image: 172.50.0.2:5000/openshift/jenkins-slave-bddstack
-       Arguments to pass to the command: ${computer.jnlpmac} ${computer.name}
-
-    NOTE: You want to update the Memory settings to 4Gi Max memory.
-    
-    ![](https://github.com/BCDevOps/BDDStack/blob/master/images/bddstack-kubernet-pod-template.jpeg)
-
+    Terefore there is no need to configure a kubernetes pod template in the Jenkins configuration.
