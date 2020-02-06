@@ -31,6 +31,8 @@ BDDStack generates 4 types of [reports](https://github.com/BCDevOps/BDDStack/wik
 
 [BDDStack and ReactJS](https://github.com/BCDevOps/BDDStack/wiki/Testing-ReactJS-Applications)
 
+[Find new library versions](https://github.com/BCDevOps/BDDStack/wiki/How-to-check-for-new-library-versions)
+
 # Overview of the Test Tools Used
 
 [Tools](https://github.com/BCDevOps/BDDStack/wiki/Testing-Tools-Usage-Overview)
